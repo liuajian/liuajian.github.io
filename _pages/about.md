@@ -113,7 +113,7 @@ Email: <a href="mailto:ajian.liu@ia.ac.cn">ajian.liu@ia.ac.cn</a>, <a href="mail
 
 ***Ajian Liu***, Zichang Tan, Jun Wan, Yanyan Liang, Zhen Lei, Guodong Guo, Stan Z Li
 
-[[**PDF**]](https://drive.google.com/file/d/147lc7vvp4ud1ZLjH1FH24ry_oDgP0Ap5/view)
+[[**PDF**]](https://ieeexplore.ieee.org/document/9374963)
 </div>
 </div>
 
