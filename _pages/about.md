@@ -27,6 +27,10 @@ Google Scholar: <a href=' '>google scholar citations <strong><span id='total_cit
 Email: <a href="mailto:ajian.liu@ia.ac.cn">ajian.liu@ia.ac.cn</a>, <a href="mailto:ajianliu92@gmail.com">ajianliu92@gmail.com</a>
 
 # 🔥 News(My CCF-A and IEEE-Trans papers as first, co-first, or corresponding author. I would like to thank all the authors for their contributions.)
+- *2026.12*: 🎉🎉 [Haocheng Yuan] 指导学生发表 SCI-1 期刊论文 TIP-2026（本领域 Top 5% 期刊），物理与数字联合攻击检测，通信作者。
+- *2026.09*: 🎉🎉 [Jiachen Guo] 指导学生发表 CCF-A 会议论文 NeurIPS-2026，大小模型协同，通信作者。
+- *2026.09*: 🎉🎉 [Hao Mo] 指导学生发表 CCF-A 会议论文 NeurIPS-2026，伯努利流模型，通信作者。
+- *2026.07*: 🎉🎉 [Hui Ma] 指导学生发表 SCI-1 期刊论文 TIFS-2026，灵活模态人脸防伪，共同第一作者。
 - *2026.07*: 🎉🎉 [Ajian Liu] 被聘请为“北京建筑大学”硕士研究生校外指导教师，聘期 2026/06/29 - 2030/06/28，欢迎报考。
 - *2026.06*: 🎉🎉 [Ajian Liu] 获批“中国科学院自动化研究所-多模态人工智能系统全国重点实验室-优秀青年基金”，10万，主持。
 - *2026.06*: 🎉🎉 [Ajian Liu] 发表 CCF-A 期刊论文 IJCV-2026，基于类别-实例提示工程的域泛化人脸活体检测，第一作者。
@@ -36,7 +40,7 @@ Email: <a href="mailto:ajian.liu@ia.ac.cn">ajian.liu@ia.ac.cn</a>, <a href="mail
 - *2025.11*: 🎉🎉 [Xinxing Yu] 指导学生发表 CCF-A 会议论文 AAAI-2026，3D 点云重建方向，通信作者。
 - *2025.10*: 🎉🎉 [Ajian Liu] 基于 ICCV-2025 举办第 6 届人脸活体检测研讨会与竞赛，发布 UniAttackData++ 数据集，联合主席身份。
 - *2025.09*: 🎉🎉 [Shunxin Chen] 指导学生发表 SCI-1 期刊论文 IJCV-2026，联合攻击检测算法，共同第一作者。
-- *2025.09*: 🎉🎉 [Hui Ma] 指导学生发表 SCI-1 期刊论文 TMM-2025（本领域 Top 5% 期刊），域泛化的人脸活体检测算法，通信作者。
+- *2025.09*: 🎉🎉 [Hui Ma] 指导学生发表 SCI-1 期刊论文 TMM-2025（本领域 Top 5% 期刊），域泛化的人脸活体检测算法，共同第一作者。
 - *2025.05*: 🎉🎉 [Xun Lin] 指导学生发表 SCI-1 期刊论文 TPAMI-2025（本领域 Top 5% 期刊），多模态域泛化的人脸活体检测算法，共同第一作者。
 - *2025.04*: 🎉🎉 [Yongze Li] 指导学生发表 SCI-1 期刊论文 TIFS-2025，联合攻击检测算法，通信作者。
 - *2025.04*: 🎉🎉 [Jiabao Guo] 指导学生发表 SCI-1 期刊论文 TMM-2025（本领域 Top 5% 期刊），域泛化的人脸活体检测算法，通信作者。
@@ -66,7 +70,7 @@ Email: <a href="mailto:ajian.liu@ia.ac.cn">ajian.liu@ia.ac.cn</a>, <a href="mail
 - *2021.03*: 🎉🎉 [Ajian Liu] 发表第 SCI-1 期刊论文 TIFS-2021，跨模态转换的人脸活体检测算法，第一作者。
 - *2020.06*: 🎉🎉 [Ajian Liu] 基于 CVPR-2020 举办第 2 届人脸活体检测研讨会与竞赛，发布 CASIA-SURF CeFA 数据集，联合主席身份。
 - *2019.06*: 🎉🎉 [Ajian Liu] 基于 CVPR-2019 举办第 1 届人脸活体检测研讨会与竞赛，发布 CASIA-SURF 数据集，联合主席身份。
-- *2018.09*: 🎉🎉 博士入读澳门科技大学，开启科研旅程，导师李子青教授、万军研究员、梁延研教授。
+- *2018.09*: 🎉🎉 博士入读澳门科技大学，导师李子青教授、雷震研究员、万军研究员、梁延研教授。
 
 # 📝 Publications (# equal contribution, * corresponding author)
 # 📕 Book Chapter:
