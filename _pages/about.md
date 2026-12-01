@@ -20,7 +20,7 @@ I am currently an Associate Researcher in the State Key Laboratory of Multimodal
 
 I was a Postdoctoral Researcher at CBSR Lab, MAIS CASIA, working with Prof. <a href='https://scholar.google.com/citations?user=cuJ3QG8AAAAJ&hl=zh-CN'>Zhen Lei (雷震, IEEE Fellow)</a>. I graduated from Macau University of Science and Technology (MUST) (澳门科技大学) <img src='images/must.png' width="30" height="30" /> with a PhD's degree from the Faculty of Innovation Engineering (创新工程学院), School of Computer Science and Engineering (计算机科学与工程学院), supervised by Prof. [Stan Z. Li (李子青, IEEE Fellow)](https://scholar.google.com/citations?user=Y-nyLGIAAAAJ&hl=zh-CN) and [Jun Wan (万军, 北京市杰青)](https://scholar.google.com/citations?user=bSbc7FQAAAAJ&hl=zh-CN).
 
-My research interests include Face Anti-Spoofing (FAS), Deepfake Detection (DFD), and AI-Generated Content Detection. I have published more than 20 papers as the first or corresponding author in prestigious international journals and conferences, including TPAMI, IJCV, TIFS, TMM, CVPR, AAAI, and ACM MM.
+My research interests include Face Anti-Spoofing (FAS), Deepfake Detection (DFD), and AI-Generated Content Detection. I have published more than 20 papers as the first or corresponding author in prestigious international journals and conferences, including TPAMI, TIP, IJCV, TIFS, TMM, CVPR, AAAI, and ACM MM.
 
 Google Scholar: <a href=' '>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a > (<a href='https://scholar.google.com/citations?user=isWtY64AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a >)/(<a href='https://scholar.google.com/citations?user=isWtY64AAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fliuajian%2Fliuajian.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
 
@@ -35,7 +35,7 @@ Email: <a href="mailto:ajian.liu@ia.ac.cn">ajian.liu@ia.ac.cn</a>, <a href="mail
 - *2026.06*: 🎉🎉 [Ajian Liu] 获批“中国科学院自动化研究所-多模态人工智能系统全国重点实验室-优秀青年基金”，10万，主持。
 - *2026.06*: 🎉🎉 [Ajian Liu] 发表 CCF-A 期刊论文 IJCV-2026，基于类别-实例提示工程的域泛化人脸活体检测，第一作者。
 - *2026.03*: 🎉🎉 [Ajian Liu] 发表 CCF-A 期刊论文 TPAMI-2026，基于域引导提示分布学习的域泛化人脸活体检测，第一作者。
-- *2026.03*: 🎉🎉 [Ajian Liu] 晋升为副研员（科学研究序列），定量评估第二名。
+- *2026.03*: 🎉🎉 [Ajian Liu] 晋升为副研员（科学研究序列）。
 - *2026.02*: 🎉🎉 [Xinxing Yu] 指导学生发表 CCF-A 会议论文 CVPR-2026，3D 点云重建方向，通信作者。
 - *2025.11*: 🎉🎉 [Xinxing Yu] 指导学生发表 CCF-A 会议论文 AAAI-2026，3D 点云重建方向，通信作者。
 - *2025.10*: 🎉🎉 [Ajian Liu] 基于 ICCV-2025 举办第 6 届人脸活体检测研讨会与竞赛，发布 UniAttackData++ 数据集，联合主席身份。
