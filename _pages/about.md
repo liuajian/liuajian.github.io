@@ -338,6 +338,7 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - Keynote Speakers: Stan Z. Li, Abdenour Hadid, Xiaoming Liu, Guodong Guo, Sébastien Marcela, Guoying Zhao, Ajay Kumar, Alex Kot, Shiguang Shan, Lizhuang Ma, Karthik Nandakumar, Xiang Xu.
 
 # 🎖 Honors and Awards
+- 入选斯坦福大学与爱思唯尔发布的2026年度“全球前2%顶尖科学家榜单”，所属领域为人工智能与图像处理。
 - 入选斯坦福大学与爱思唯尔发布的2025年度“全球前2%顶尖科学家榜单”，所属领域为人工智能与图像处理。
 - Macao Young Scholars Program (澳门青年学者计划), 2024.
 - 2024-2026年度北京市青年人才托举工程, 北京市科学技术协会，2024.
@@ -361,18 +362,12 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - CSIG-数字媒体取证与安全专委会委员
 - IEEE Senior Member
 
+# 🧑‍💻 Editorial Service
+- Nominated to the Editorial Board of **IEEE Transactions on Information Forensics and Security (TIFS)**, 2026.
+- Guest Editor, Special Issue "**Trustworthy Multimodal Biometrics Authentication**", IET Biometrics (IF=1.8), 2024.
+
 # 💬 Invited Talks
+- *2026.11.01*, VideoVeritas: 基于感知代理学习的 AI 视频鉴真，CCBR 2026 面部多模态生物特征识别与安全论坛.
 - *2026.06.17*, 科研聚会-华为篇-ICML，ICML-2026 论文分享.
 - *2025.11.21*, CCBR论坛，TPAMI-2026 论文分享.
 - *2024.07.21*, 期刊投稿数据集论文的经验，Visual Intelligence 期刊发展研讨会.
-
-# 🧑‍💻 Guest Editors
-- Special Issue "**Trustworthy Multimodal Biometrics Authentication**", IET Biometrics (IF=1.8), 2024.
-
-# 📝 Journal/Conference Reviewer
-- TMM, TIFS, IJCV, TPAMI
-- IJCAI, ECCV, ACM MM, AAAI, NeurIPS, CVPR, ICML
-  
-# 🕵️ Internships
-- *2021.07 - 2022.04*, IDL, Baidu Research, China <img src='images/baidu.jpg' width="40" height="40" />.
-- *2017.07 - 2020.12*, CBSR, NLPR CASIA, China <img src='images/casia.png' width="40" height="40" />.
