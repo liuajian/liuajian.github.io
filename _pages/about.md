@@ -72,10 +72,6 @@ Email: <a href="mailto:ajian.liu@ia.ac.cn">ajian.liu@ia.ac.cn</a>, <a href="mail
 - *2019.06*: 🎉🎉 [Ajian Liu] 基于 CVPR-2019 举办第 1 届人脸活体检测研讨会与竞赛，发布 CASIA-SURF 数据集，联合主席身份。
 - *2018.09*: 🎉🎉 博士入读澳门科技大学，导师李子青教授、雷震研究员、万军研究员、梁延研教授。
 
-# 📝 Publications (# equal contribution, * corresponding author)
-# 📕 Book Chapter:
-- [1] Jun Wan, Zichang Tan, **Ajian Liu**. "**Facial Attribute Analysis**”. Handbook of Face Recognition, 2023.
-
 # 🌟 Representative Work:
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2026</div><img src='images/DGPDL.png' alt="sym" width="500" height="200"></div></div>
 <div class='paper-box-text' markdown="1">
