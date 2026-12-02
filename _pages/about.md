@@ -350,15 +350,35 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - Keynote Speakers: Stan Z. Li, Abdenour Hadid, Xiaoming Liu, Guodong Guo, Sébastien Marcela, Guoying Zhao, Ajay Kumar, Alex Kot, Shiguang Shan, Lizhuang Ma, Karthik Nandakumar, Xiang Xu.
 
 # 🎖 Honors and Awards
-- 入选斯坦福大学与爱思唯尔发布的2026年度“全球前2%顶尖科学家榜单”，所属领域为人工智能与图像处理。
-- 入选斯坦福大学与爱思唯尔发布的2025年度“全球前2%顶尖科学家榜单”，所属领域为人工智能与图像处理。
-- Macao Young Scholars Program (澳门青年学者计划), 2024.
-- 2024-2026年度北京市青年人才托举工程, 北京市科学技术协会，2024.
-- 1st Place of Pedestrian Attribute Recognition and Attributed-based Person Retrieval Challenge at WACV (国际行人属性识别竞赛), 2023.
-- Baidu Deep Learning Lab (IDL) Outstanding Intern of the Year Award（百度深度学习实验室年度优秀实习生奖), 2022.
-- IET Biometrics, High-impact article (高影响力论文), 2021.
-- 2nd of Ground Sentry Unrestricted Face Recognition Challenge (地面哨兵无约束人脸识别挑战赛), 2020.
-- IEEE Transactions on Biometric Behavior and Identity Science (TBIOM), Best Paper Award (最佳论文奖), 2020.
+# 📜 Patents
+
+**Selected Granted Chinese Invention Patents（代表性授权发明专利）**
+
+- **2025.05.16** · 一种跨模态融合引导CLIP的域泛化人脸防伪方法 — **First inventor（第一发明人）**. Patent No. **ZL202411423929.5** · [CN119339447B](https://patents.google.com/patent/CN119339447B/zh)
+- **2024.12.03** · 图像处理方法、模型训练方法、装置、设备及介质 — **First inventor（第一发明人）**. Patent No. **ZL202210358363.7** · [CN114693977B](https://patents.google.com/patent/CN114693977B/zh)
+
+
+# 🎖 Honors and Awards
+
+- **2026** · 入选斯坦福大学与爱思唯尔发布的 2026 年度“全球前 2% 顶尖科学家榜单”，领域为人工智能与图像处理。
+- **2026.06** · **CVPR 2026 Outstanding Reviewer（杰出审稿人）**，获 IEEE/CVF CVPR 2026 组委会表彰。[大会手册](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf)
+- **2025** · 入选斯坦福大学与爱思唯尔发布的 2025 年度“全球前 2% 顶尖科学家榜单”（单年度影响力），领域为人工智能与图像处理。
+- **2025** · **广东省计算机学会优秀论文奖一等奖**，获奖论文为 *[Reliable and Balanced Transfer Learning for Generalized Multimodal Face Anti-Spoofing](https://doi.org/10.1109/TPAMI.2025.3573785)*（IEEE TPAMI），本人为共同第一作者。
+- **2025** · **第十九届“挑战杯”全国大学生课外学术科技作品竞赛“人工智能+”专项赛应用赛一等奖**。担任合肥工业大学获奖团队的指导教师，作品为《慧眼识真伪——面向社会场景的全模态 AIGC 鉴伪系统》。[校方报道](https://ci.hfut.edu.cn/info/1065/15954.htm)
+- **2025** · **Outstanding Contribution Award（杰出贡献奖）**，[IJCAI 2025 Workshop & Challenge on Deepfake Detection, Localization, and Interpretability](https://deepfake-workshop-ijcai2025.github.io/main/index.html)。
+- **2025** · **隐者联盟年度杰出论文奖**，获奖论文为 *TASAR: Transfer-Based Attack on Skeletal Action Recognition*（ICLR 2025），本人为合著者。
+- **2024** · **Macao Young Scholars Program（澳门青年学者计划）**，入选。
+- **2024** · **[北京市科学技术协会青年人才托举工程（2024–2026）](https://www.bast.net.cn/art/2024/2/8/art_31266_19153.html)**，入选。
+- **2023** · **First Place, WACV Pedestrian Attribute Recognition Challenge（WACV 行人属性识别竞赛赛道 1 冠军）**，本人为 [melaeric 队成员](https://chalearnlap.cvc.uab.es/challenge/52/description/)。
+- **2022** · **Baidu Deep Learning Lab (IDL) Outstanding Intern of the Year Award（百度深度学习实验室年度优秀实习生奖）**。
+- **2022** · **IET Biometrics High-Impact Article（高影响力论文）**，本人第一作者论文 *[Cross-ethnicity face anti-spoofing recognition challenge: A review](https://doi.org/10.1049/bme2.12002)* 入选 Wiley/IET 专题辑。
+- **2021** · **Huawei Ascend Crowdsourcing Developer（华为昇腾众智开发者）**。
+- **2020** · **[IEEE TBIOM 2020 Best Paper Award（最佳论文奖）](https://ieee-biometrics.org/awards/transactions-on-biometrics-behavior-identity-science-best-paper-award/)**，获奖论文为 *[CASIA-SURF: A Large-Scale Multi-Modal Benchmark for Face Anti-Spoofing](https://doi.org/10.1109/TBIOM.2020.2973001)*，本人为共同第一作者，证书于 2022 年颁发。
+- **2020** · **Second Place, Ground Sentry Unrestricted Face Recognition Challenge（地面哨兵无约束人脸识别挑战赛第二名）**。
+
+# 🌐 Research Impact（成果应用）
+
+- **2026.11** · **通用深度伪造检测技术应用于视频人像真伪鉴定。** 据公安部鉴定中心于 2026 年 11 月 24 日出具的应用证明，中国科学院自动化研究所万军研究员团队研发的通用深度伪造检测技术，已用于该中心的视频人像真伪鉴定和深度伪造检测工作，辅助鉴定人员发现可疑伪造线索并复核复杂样本。
 
 # 🚀 Projects and Funds
 - 中国科学院自动化研究所-多模态人工智能系统全国重点实验室-优秀青年基金，2026-07 至 2027-07，10万元，主持.
