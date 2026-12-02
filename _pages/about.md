@@ -349,17 +349,12 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - **CVPR2019**, **[CASIA_SURF](https://pan.baidu.com/s/1QFDRr-Ovzob6rQYpKeb8wg?pwd=692v)**, Multi-modal Face Anti-spoofing Attack Detection Challenge, **503/4**.
 - Keynote Speakers: Stan Z. Li, Abdenour Hadid, Xiaoming Liu, Guodong Guo, Sébastien Marcela, Guoying Zhao, Ajay Kumar, Alex Kot, Shiguang Shan, Lizhuang Ma, Karthik Nandakumar, Xiang Xu.
 
-# 🎖 Honors and Awards
 # 📜 Patents
-
 **Selected Granted Chinese Invention Patents（代表性授权发明专利）**
-
 - **2025.05.16** · 一种跨模态融合引导CLIP的域泛化人脸防伪方法 — **First inventor（第一发明人）**. Patent No. **ZL202411423929.5** · [CN119339447B](https://patents.google.com/patent/CN119339447B/zh)
 - **2024.12.03** · 图像处理方法、模型训练方法、装置、设备及介质 — **First inventor（第一发明人）**. Patent No. **ZL202210358363.7** · [CN114693977B](https://patents.google.com/patent/CN114693977B/zh)
 
-
 # 🎖 Honors and Awards
-
 - **2026** · 入选斯坦福大学与爱思唯尔发布的 2026 年度“全球前 2% 顶尖科学家榜单”，领域为人工智能与图像处理。
 - **2026.06** · **CVPR 2026 Outstanding Reviewer（杰出审稿人）**，获 IEEE/CVF CVPR 2026 组委会表彰。[大会手册](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf)
 - **2025** · 入选斯坦福大学与爱思唯尔发布的 2025 年度“全球前 2% 顶尖科学家榜单”（单年度影响力），领域为人工智能与图像处理。
@@ -377,10 +372,12 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - **2020** · **Second Place, Ground Sentry Unrestricted Face Recognition Challenge（地面哨兵无约束人脸识别挑战赛第二名）**。
 
 # 🌐 Research Impact（成果应用）
-
-- **2026.11** · **通用深度伪造检测技术应用于视频人像真伪鉴定。** 据公安部鉴定中心于 2026 年 11 月 24 日出具的应用证明，中国科学院自动化研究所万军研究员团队研发的通用深度伪造检测技术，已用于该中心的视频人像真伪鉴定和深度伪造检测工作，辅助鉴定人员发现可疑伪造线索并复核复杂样本。
+- **2026.11** · **公安部鉴定中心｜视频人像真伪鉴定。** 据该中心于 2026 年 11 月 24 日出具的应用证明，中国科学院自动化研究所万军研究员团队研发的通用深度伪造检测技术，已用于该中心的视频人像真伪鉴定和深度伪造检测工作，辅助鉴定人员发现可疑伪造线索并复核复杂样本。
+- **2023.07–08** · **成都第 31 届世界大学生夏季运动会。** 据赛事相关感谢信，中国科学院自动化研究所团队研发的人脸防伪技术为赛事安保中的人脸活体检测与身份核验提供了技术支持。
+- **2023.03** · **博鳌亚洲论坛 2023 年年会。** 据琼海市公安局感谢信，中国科学院自动化研究所团队研发的人脸防伪技术用于年会安保中的人脸活体检测与身份核验。
 
 # 🚀 Projects and Funds
+- 北京市自然科学基金面上项目《物理一致性与证据协同推理驱动的AI合成视频检测》，2027 年 1 月至 2029 年 12 月，20 万元，主持。
 - 中国科学院自动化研究所-多模态人工智能系统全国重点实验室-优秀青年基金，2026-07 至 2027-07，10万元，主持.
 - 浙江大学区块链与数据安全全国重点实验室, 2025-07 至 2027-07, 5万元, 主持.
 - 澳门青年学者计划, 2025-03 至 2027-03, 72万元, 主持.
