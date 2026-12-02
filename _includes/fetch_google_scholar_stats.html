@@ -1,3 +1,4 @@
+{% comment %}
 <script>
     $(document).ready(function () {
         {% if site.google_scholar_stats_use_cdn %}
@@ -16,4 +17,60 @@
             });
         });
     })
+</script>
+{% endcomment %}
+
+<script>
+(async function updatePaperCitations() {
+    if (document.readyState === "loading") {
+        await new Promise((resolve) => {
+            document.addEventListener("DOMContentLoaded", resolve, { once: true });
+        });
+    }
+
+    const papers = document.querySelectorAll(".show_paper_citations[data]");
+    if (!papers.length) return;
+
+    const repository = {{ site.repository | default: "liuajian/liuajian.github.io" | jsonify }};
+    const path = "google-scholar-stats/gs_data.json";
+    const sources = [
+        `https://raw.githubusercontent.com/${repository}/${path}`,
+        `https://cdn.jsdelivr.net/gh/${repository}@${path}`
+    ];
+
+    let lastError;
+    for (const source of sources) {
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 4000);
+
+        try {
+            const response = await fetch(source, {
+                cache: "no-store",
+                signal: controller.signal
+            });
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+            const data = await response.json();
+            let updated = 0;
+
+            for (const paper of papers) {
+                const id = paper.getAttribute("data").trim();
+                const count = String(data?.publications?.[id]?.num_citations ?? "").trim();
+                if (!/^\d+$/.test(count)) continue;
+
+                paper.textContent = ` | Citations: ${count}`;
+                updated += 1;
+            }
+
+            if (updated > 0) return;
+            lastError = new Error("No matching publication citation records");
+        } catch (error) {
+            lastError = error;
+        } finally {
+            clearTimeout(timeout);
+        }
+    }
+
+    console.warn("Could not load individual paper citations.", lastError);
+})();
 </script>
