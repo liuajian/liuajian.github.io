@@ -22,8 +22,6 @@ I was a Postdoctoral Researcher at CBSR Lab, MAIS CASIA, working with Prof. <a h
 
 My research interests include Face Anti-Spoofing (FAS), Deepfake Detection (DFD), and AI-Generated Content Detection. I have published more than 20 papers as the first or corresponding author in prestigious international journals and conferences, including TPAMI, TIP, IJCV, TIFS, TMM, CVPR, AAAI, and ACM MM.
 
-{% Google Scholar: <a href=' '>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a > (<a href='https://scholar.google.com/citations?user=isWtY64AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a >)/(<a href='https://scholar.google.com/citations?user=isWtY64AAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fliuajian%2Fliuajian.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).%}
-
 Google Scholar:
 <a href="https://scholar.google.com/citations?user=isWtY64AAAAJ">
   <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fliuajian%2Fliuajian.github.io%40google-scholar-stats%2Fgs_data_shieldsio.json&amp;logo=Google%20Scholar&amp;labelColor=f6f6f6&amp;color=9cf&amp;style=flat&amp;label=citations" alt="Google Scholar citations">
