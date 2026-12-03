@@ -31,6 +31,7 @@ Google Scholar:
 Email: <a href="mailto:ajian.liu@ia.ac.cn">ajian.liu@ia.ac.cn</a>, <a href="mailto:ajianliu92@gmail.com">ajianliu92@gmail.com</a>
 
 # 🔥 News(My CCF-A and IEEE-Trans papers as first, co-first, or corresponding author. I would like to thank all the authors for their contributions.)
+
 - *2026.12*: 🎉🎉 [Haocheng Yuan] 指导学生发表 SCI-1 期刊论文 TIP-2026（本领域 Top 5% 期刊），物理与数字联合攻击检测，通信作者。
 - *2026.09*: 🎉🎉 [Jiachen Guo] 指导学生发表 CCF-A 会议论文 NeurIPS-2026，大小模型协同，通信作者。
 - *2026.09*: 🎉🎉 [Hao Mo] 指导学生发表 CCF-A 会议论文 NeurIPS-2026，伯努利流模型，通信作者。
@@ -257,7 +258,7 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - [35] Yanting Wu, **Ajian Liu**, Siyu Xia, Yunlong Wang, Xinyang Song, Jie Gui, Zhenan Sun, Qi Li. "**DOME: A Decoupled Offline-Online Memory Externalization Framework for Interpretable Domain-Generalized Face Anti-spoofing**". International Journal of Computer Vision (IJCV), 2026/10.
 - [34] Yunfeng Diao, Yuxuan Li, Jiabao Guo, Xun Lin, **Ajian Liu**, Jun Wan, Joey Tianyi Zhou, Zitong Yu, Zhen Lei. "**Modality- and Domain-Aware Adaptivity for Generalized Multimodal Face Anti-Spoofing**". IEEE Transactions on Information Forensics and Security (TIFS), 2026/9.
 - [33] **Ajian Liu**, Xun Lin, Ruicong Zhi, Yanyan Liang, Xinshan Zhu, Zhanchuan Cai, Jun Wan, Sergio Escalera, Zhen Lei. "**DGPDL: Domain-Guided Prompt Distribution Learning for Generalizable Face Anti-spoofing**". IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026/8.
-- [32] Hui Ma, **Ajian Liu#**, Ning Li, Liying Yang, Boyun Wang, Hang Zou, Yuan Zhang, Jing Huang, Zhiqiang Pu, Jun Wan, Zhanchuan Cai, Zhen Lei, Yanyan Liang. "**Flexible Modal Mixture-of-Experts With Inter-Modal Knowledge Distillation for Face Anti-Spoofing**". IEEE Transactions on Information Forensics and Security (TIFS), 2026/7.
+- [32] Hui Ma#, **Ajian Liu#**, Ning Li, Liying Yang, Boyun Wang, Hang Zou, Yuan Zhang, Jing Huang, Zhiqiang Pu, Jun Wan, Zhanchuan Cai, Zhen Lei, Yanyan Liang. "**Flexible Modal Mixture-of-Experts With Inter-Modal Knowledge Distillation for Face Anti-Spoofing**". IEEE Transactions on Information Forensics and Security (TIFS), 2026/7.
 - [31] Haoyuan Zhang, Xiangyu Zhu, Li Gao, **Ajian Liu**, Siran Peng, Zhen Lei. "**CPG-PAD: Concept-Informed Prompts Guided Presentation Attack Detection**". IEEE Transactions on Information Forensics and Security (TIFS), 2026/7.
 - [30] Ning Li, Zhu Xiong, Suigu Tang, Zhenhui Zhao, Shuai Xue, Chaohao Jiang, **Ajian Liu**, Yanyan Liang. "**An X-ray Dataset and Benchmark for AI-Based Diagnosis of Monteggia Fractures**". Scientific Data (Sci Data), 2026/7.
 - [29] Ziyuan Feng, **Ajian Liu**, Hui Ma, Xiaoyuan Yu, Yanyan Liang. "**Geo-Aligner: From Per-Frame Monocular Depth to Scale-Consistent Video Geometry**". KSII Transactions on Internet and Information Systems (TIIS), 2026/6.
@@ -266,29 +267,29 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - [26] Ziyuan Feng, Xuxin Lin, Xiaoyuan Yu, Qiuyi Xu, **Ajian Liu**, Yanyan Liang. "**GeoReFace: Geometrically-Consistent 3D Facial Retargeting via Dual-Domain Adaptive Normalization**". IET Image Processing, 2026/4.
 - [25] Hui Ma, **Ajian Liu**, Xun Lin, Hugo Jair Escalante, Isabelle Guyon, Jun Wan, Zhen Lei, Yanyan Liang. "**Cm-clip: Few-shot cross-modal generalization for face anti-spoofing via prompt learning**". Machine Intelligence Research (MIR), 2026/4.
 - [24] Guoqing Ma, Xun Lin, Hui Ma, **Ajian Liu**, Yizhong Liu, Wenzhong Tang, Shan Yu, Chenqi Kong, Yi Yu. "**Stegaffd: Privacy-preserving face forgery detection via fine-grained steganographic domain lifting**". Machine Intelligence Research (MIR), 2026/4.
-- [23] Shunxin Chen, **Ajian Liu#**, Hao Fang, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong Liu, Jiankang Deng, Sergio Escalera, Xiaoming Liu, Jun Wan, Zhen Lei. "**UniAttack: Unified Physical-Digital Face Attack Detection**". International Journal of Computer Vision (IJCV), 2026/3.
+- [23] Shunxin Chen#, **Ajian Liu#**, Hao Fang, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong Liu, Jiankang Deng, Sergio Escalera, Xiaoming Liu, Jun Wan, Zhen Lei. "**UniAttack: Unified Physical-Digital Face Attack Detection**". International Journal of Computer Vision (IJCV), 2026/3.
 - [22] Junze Zheng, Xinping Gao, **Ajian Liu**, Haocheng Yuan, Jun Wan, Yanyan Liang, Jiankang Deng, Sergio Escalera, Hugo Jair Escalante, Zhen Lei, Isabelle Guyon, Du Zhang. "**Unified Physical–Digital Face Attack Detection Challenge: A Review**". IET Biometrics, 2026/2.
 - [21] Shijie Rao, Yidong Huang, Xueqian Zhang, Hao Fang, **Ajian Liu**, Jun Wan, Kaiyu Cui, Yali Li. "**HySpeFAS: A Hyperspectral Face Anti-Spoofing Dataset Based on Snapshot Compressive Imaging**". IEEE Transactions on Information Forensics and Security (TIFS), 2026.
 - [20] Tong Wu, Feng Lin, Gaojian Wang, Tiantian Liu, Zhibo Wang, Weizhi Meng, **Ajian Liu**, Kui Ren. "**CoGA: A Collaborative Gray-Box Adversarial Attack for Multimodal Language Models**". IEEE Transactions on Information Forensics and Security (TIFS), 2026.
-- [19] Hui Ma, **Ajian Liu#**, Shuai Xue, Yunfeng Diao, Dashuang Liang, Hailun Liang, Yanyan Liang, Jun Wan, Xun Yang, ZhenZhen Hu, Zhen Lei. "**CLIP-SA: CLIP-Guided Semantic Alignment for Generalizable Face Anti-spoofing**". IEEE Transactions on Multimedia (TMM), 2026.
+- [19] Hui Ma#, **Ajian Liu#**, Shuai Xue, Yunfeng Diao, Dashuang Liang, Hailun Liang, Yanyan Liang, Jun Wan, Xun Yang, ZhenZhen Hu, Zhen Lei. "**CLIP-SA: CLIP-Guided Semantic Alignment for Generalizable Face Anti-spoofing**". IEEE Transactions on Multimedia (TMM), 2026.
 - [18] Jiabao Guo, **Ajian Liu**\*, Yunfeng Diao, Jin Zhang, Hui Ma, Bo Zhao, Richang Hong, Meng Wang. "**Domain Generalization for Face Anti-spoofing via Content-aware Composite Prompt Engineering**". IEEE Transactions on Multimedia (TMM), 2026.
 - [17] Ning Li, **Ajian Liu**, Chaohao Jiang, Suigu Tang, Yongze Li, Yanyan Liang. "**Dual-teacher guided denoising distillation for anomaly detection**". IEEE Access, 2025/10/1.
 - [16] Ning Li, **Ajian Liu**, Zhenwei Zhu, Xuxin Lin, Hui Ma, Hong-Ning Dai, Yanyan Liang. "**Knowledge Distillation-Based Anomaly Detection via Adaptive Discrepancy Optimization**". IEEE Transactions on Industrial Informatics (TII), 2025/9.
-- [15] Xun Lin, **Ajian Liu#**, Zitong Yu, Rizhao Cai, Shuai Wang, Yi Yu, Jun Wan, Zhen Lei, Xiaochun Cao, Alex Kot. "**Reliable and Balanced Transfer Learning for Generalized Multimodal Face Anti-Spoofing**". IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2025/9.
+- [15] Xun Lin#, **Ajian Liu#**, Zitong Yu, Rizhao Cai, Shuai Wang, Yi Yu, Jun Wan, Zhen Lei, Xiaochun Cao, Alex Kot. "**Reliable and Balanced Transfer Learning for Generalized Multimodal Face Anti-Spoofing**". IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2025/9.
 - [14] Zitong Yu, Rizhao Cai, Yawen Cui, **Ajian Liu**, Changsheng Chen. "**Visual prompt flexible-modal face anti-spoofing**". IEEE Transactions on Dependable and Secure Computing (TDSC), 2025/5.
 - [13] Hang Zou, Chenxi Du, **Ajian Liu**, Yuan Zhang, Jing Liu, Mingchuan Yang, Jun Wan, Hui Zhang, Zhenan Sun. "**Towards Generalized Iris Presentation Attack Detection: A Mask-and-Distill Mixture of Experts Approach**". IEEE Transactions on Information Forensics and Security (TIFS), 2025.
 - [12] Yongze Li, Ning Li, **Ajian Liu**\*, Hui Ma, Liying Yang, Xihong Chen, Zhiyao Liang, Yanyan Liang, Jun Wan, Zhen Lei. "**FA^{3}-CLIP: Frequency-Aware Cues Fusion and Attack-Agnostic Prompt Learning for Unified Face Attack Detection**". IEEE Transactions on Information Forensics and Security (TIFS), 2025.
 - [11] Hao Tan, Zichang Tan, Dunfang Weng, **Ajian Liu**, Jun Wan, Zhen Lei, Stan Z. Li, "**Vision Transformer with Relation Exploration for Pedestrian Attribute Recognition**". IEEE Transactions on Multimedia (TMM), 2025.
 - [10] **Ajian Liu**\*. "**CA-MoEiT: Generalizable Face Anti-spoofing via Dual Cross-Attention and Semi-fixed Mixture-of-Expert**". International Journal of Computer Vision (IJCV), 2024/11.
-- [9] Hao Fang, **Ajian Liu#**, Jun Wan, Sergio Escalera, Chenxu Zhao, Xu Zhang, Stan Z Li, Zhen Lei. "**Surveillance face anti-spoofing**”. IEEE Transactions on Information Forensics and Security (TIFS), 2024.
+- [9] Hao Fang#, **Ajian Liu#**, Jun Wan, Sergio Escalera, Chenxu Zhao, Xu Zhang, Stan Z Li, Zhen Lei. "**Surveillance face anti-spoofing**”. IEEE Transactions on Information Forensics and Security (TIFS), 2024.
 - [8] **Ajian Liu**, Zichang Tan, Zitong Yu, Chenxu Zhao, Jun Wan, Yanyan Liang, Zhen Lei, Du Zhang, Stan Z Li, Guodong Guo. "**FM-ViT: Flexible Modal Vision Transformers for Face Anti-Spoofing**". IEEE Transactions on Information Forensics and Security (TIFS), 2023.
 - [7] Zichang Tan, **Ajian Liu**, Jun Wan, Zhen Lei, Guodong Guo. "**Exploring the limits of hard example mining for id document to selfie matching**". IEEE Transactions on Biometrics, Behavior, and Identity Science (TBIOM), 2022/10.
 - [6] **Ajian Liu**, Chenxu Zhao, Zitong Yu, Jun Wan, Anyang Su, Xing Liu, Zichang Tan, Sergio Escalera, Junliang Xing, Yanyan Liang, Guodong Guo, Zhen Lei, Stan Z Li, Du Zhang. "**Contrastive context-aware learning for 3d high-fidelity mask face presentation attack detection**”. IEEE Transactions on Information Forensics and Security (TIFS), 2022.
 - [5] Zichang Tan, **Ajian Liu**, Jun Wan, Hao Liu, Zhen Lei, Guodong Guo, Stan Z Li. "**Cross-batch hard example mining with pseudo large batch for id vs. spot face recognition**”. IEEE Transactions on Image Processing (TIP), 2022.
 - [4] **Ajian Liu**, Zichang Tan, Jun Wan, Yanyan Liang, Zhen Lei, Guodong Guo, Stan Z Li. "**Face anti-spoofing via adversarial cross-modality translation**”. IEEE Transactions on Information Forensics and Security (TIFS), 2021.
 - [3] **Ajian Liu**, Xuan Li, Jun Wan, Yanyan Liang, Sergio Escalera, Hugo Jair Escalante, Meysam Madadi, Yi Jin, Zhuoyuan Wu, Xiaogang Yu, Zichang Tan, Qi Yuan, Ruikun Yang, Benjia Zhou, Guodong Guo, Stan Z Li. "**Cross‐ethnicity face anti‐spoofing recognition challenge: A review**”. IET Biometrics, 2021.
-- [2] Shifeng Zhang, **Ajian Liu#**, Jun Wan, Yanyan Liang, Guodong Guo, Sergio Escalera, Hugo Jair Escalante, Stan Z Li. "**Casia-surf: A large-scale multi-modal benchmark for face anti-spoofing**”. IEEE Transactions on Biometrics, Behavior, and Identity Science (TBIOM), 2020/4.
-- [1] Fengmei Liang, Yajun Xu, Weixin Li, Xiaoling Ning, Xueou Liu, **Ajian Liu**. "**Recognition algorithm based on improved FCM and rough sets for meibomian gland morphology**”. Applied Sciences, 2017.
+- [2] Shifeng Zhang#, **Ajian Liu#**, Jun Wan, Yanyan Liang, Guodong Guo, Sergio Escalera, Hugo Jair Escalante, Stan Z Li. "**Casia-surf: A large-scale multi-modal benchmark for face anti-spoofing**”. IEEE Transactions on Biometrics, Behavior, and Identity Science (TBIOM), 2020/4.
+
 
 # 📋 Conferences
 
@@ -308,22 +309,22 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - [33] Zhengyu Dou, Xiaomei Zhang, **Ajian Liu**, Fengmei Liang, Hongsen Bi, Zhen Lei. "**DRAge: Dynamic Routing Mixture of Experts for Facial Age Estimation**". Chinese Conference on Biometric Recognition (CCBR 2025), 2026.
 - [32] Tianshun Han, Benjia Zhou, **Ajian Liu**, Yanyan Liang, Du Zhang, Zhen Lei, Jun Wan. "**PESTalk: Speech-Driven 3D Facial Animation with Personalized Emotional Styles**”. Proceedings of the 33rd ACM International Conference on Multimedia (ACM MM), 2025/10/27.
 - [31] Xinqi Su, Zitong Yu, Yawen Cui, **Ajian Liu**, Xun Lin, Yuhao Wang, Haochen Liang, Wenhui Li, Li Shen, Xiaochun Cao. "**Dynamic analysis and adaptive discriminator for fake news detection**”. Proceedings of the 33rd ACM International Conference on Multimedia (ACM MM), 2025/10/27.
-- [30] Hui Ma, **Ajian Liu#**, Yongze Li, Chuanbiao Song, Xiao Guo, Changtao Miao, Wanyi Zhuang, Junze Zheng, Shunxin Chen, Yan Hong, Jiabao Guo, Jiankang Deng, Jun Lan, Weiqiang Wang, Tao Gong, Qi Chu, Sergio Escalera, Hugo Jair Escalante, Xiaoming Liu, Zhen Lei, Isabelle Guyon, Yanyan Liang, Jun Wan. "**UniAttackData+: Unified Physical-Digital Attack Detection+ Challenge**". IEEE/CVF International Conference on Computer Vision Workshops (ICCVW), 2025.
+- [30] Hui Ma#, **Ajian Liu#**, Yongze Li, Chuanbiao Song, Xiao Guo, Changtao Miao, Wanyi Zhuang, Junze Zheng, Shunxin Chen, Yan Hong, Jiabao Guo, Jiankang Deng, Jun Lan, Weiqiang Wang, Tao Gong, Qi Chu, Sergio Escalera, Hugo Jair Escalante, Xiaoming Liu, Zhen Lei, Isabelle Guyon, Yanyan Liang, Jun Wan. "**UniAttackData+: Unified Physical-Digital Attack Detection+ Challenge**". IEEE/CVF International Conference on Computer Vision Workshops (ICCVW), 2025.
 - [29] Jiabao Guo, Yadian Wang, Hui Ma, Yuhao Fu, Ju Jia, Hui Liu, Shengeng Tang, Lechao Cheng, Yufeng Diao, **Ajian Liu**\*. "**Spoofing-aware Prompt Learning for Unified Physical-Digital Facial Attack Detection**". IEEE/CVF International Conference on Computer Vision Workshops (ICCVW), 2025.
 - [28] Liying Yang, Chen Liu, Zhenwei Zhu, **Ajian Liu**, Hui Ma, Jian Nong, Yanyan Liang. "**Not all frame features are equal: Video-to-4d generation via decoupling dynamic-static features**”. International Conference on Computer Vision (ICCV), 2025/10/19.
 - [27] Zuying Xie, Changtao Miao, **Ajian Liu**\*, Jiabao Guo, Feng Li, Dan Guo, Yunfeng Diao. "**SUEDE: Shared Unified Experts for Physical-Digital Face Attack Detection Enhancement**”. IEEE International Conference on Multimedia & Expo (ICME), 2025.
 - [26] Hao Tan, Zichang Tan, Jun Li, **Ajian Liu**, Jun Wan, Zhen Lei. "**Recover and Match: Open-Vocabulary Multi-Label Recognition through Knowledge-Constrained Optimal Transport**”. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025.
 - [25] Yunfeng Diao, Baiqi Wu, Ruixuan Zhang, **Ajian Liu**, Xiaoshuai Hao, Xingxing Wei, Meng Wang, He Wang. "**Tasar: Transfer-based attack on skeletal action recognition**”. International Conference on Learning Representations (ICLR), 2025/5/1.
-- [24] Shunxin Chen, **Ajian Liu#**, Junze Zheng, Jun Wan, Kailai Peng, Sergio Escalera, Zhen Lei. "**Mixture-of-Attack-Experts with Class Regularization for Unified Physical-Digital Face Attack Detection**”. Proceedings of the AAAI Conference on Artificial Intelligence (Oral), 2025.
+- [24] Shunxin Chen#, **Ajian Liu#**, Junze Zheng, Jun Wan, Kailai Peng, Sergio Escalera, Zhen Lei. "**Mixture-of-Attack-Experts with Class Regularization for Unified Physical-Digital Face Attack Detection**”. Proceedings of the AAAI Conference on Artificial Intelligence (Oral), 2025.
 - [23] Guosheng Zhang, Keyao Wang, Haixiao Yue, **Ajian Liu**\*, Gang Zhang, Kun Yao, Errui Ding, Jingdong Wang. "**Interpretable Face Anti-Spoofing: Enhancing Generalization with Multimodal Large Language Models**”. Proceedings of the AAAI Conference on Artificial Intelligence (Oral), 2025.
 - [22] **Ajian Liu**, Hui Ma, Junze Zheng, Haocheng Yuan, Xiaoyuan Yu, Yanyan Liang, Sergio Escalera, Jun Wan, Zhen Lei. "**FM-CLIP: Flexible Modal CLIP for Face Anti-Spoofing**”. Proceedings of the 32nd ACM International Conference on Multimedia (ACM MM), 2024.
 - [21] Xun Lin, Yi Yu, Zitong Yu, Ruohan Meng, Jiale Zhou, **Ajian Liu**, Yizhong Liu, Shuai Wang, Wenzhong Tang, Zhen Lei, Alex Ko. "**HideMIA: Hidden Wavelet Mining for Privacy-Enhancing Medical Image Analysis**”. Proceedings of the 32nd ACM International Conference on Multimedia (ACM MM), 2024.
 - [20] Ying Zhang, Xiangyu Zhu, **Ajian Liu**, Xun Lin, Jun Wan, Jing Zhang, Zhen Lei. "**CPL-CLIP: Compound Prompt Learning for Flexible-Modal Face Anti-Spoofing**". IEEE International Joint Conference on Biometrics (IJCB), 2024.
 - [19] Hang Zou, Chenxi Du, Hui Zhang, Yuan Zhang, **Ajian Liu**\*, Jun Wan, Zhen Lei. "**La-SoftMoE CLIP for Unified Physical-Digital Face Attack Detection**". International Joint Conference on Biometrics (IJCB), 2024.
-- [18] Hao Fang, **Ajian Liu#**, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong Liu, Jiankang Deng, Sergio Escalera, Xiaoming Liu, Jun Wan, Zhen Lei. "**Unified Physical-Digital Face Attack Detection**”. International Joint Conference on Artificial Intelligence (IJCAI), 2024.
+- [18] Hao Fang#, **Ajian Liu#**, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong Liu, Jiankang Deng, Sergio Escalera, Xiaoming Liu, Jun Wan, Zhen Lei. "**Unified Physical-Digital Face Attack Detection**”. International Joint Conference on Artificial Intelligence (IJCAI), 2024.
 - [17] **Ajian Liu**, Shuai Xue, Jianwen Gan, Jun Wan, Yanyan Liang, Jiankang Deng, Sergio Escalera, Zhen Lei. "**CFPL-FAS: Class Free Prompt Learning for Generalizable Face Anti-spoofing**”. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024.
 - [16] Xianhua He, Dashuang Liang, Song Yang, Zhanlong Hao, Hui Ma, Binjie Mao, Xi Li, Yao Wang, Pengfei Yan, **Ajian Liu**\*. "**Joint Physical-Digital Facial Attack Detection Via Simulating Spoofing Clues**”. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), 2024.
-- [15] Haocheng Yuan, **Ajian Liu#**, Junze Zheng, Jun Wan, Jiankang Deng, Sergio Escalera, Hugo Jair Escalante, Isabelle Guyon, Zhen Lei. "**Unified Physical-Digital Attack Detection Challenge**". IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), 2024.
+- [15] Haocheng Yuan#, **Ajian Liu#**, Junze Zheng, Jun Wan, Jiankang Deng, Sergio Escalera, Hugo Jair Escalante, Isabelle Guyon, Zhen Lei. "**Unified Physical-Digital Attack Detection Challenge**". IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), 2024.
 - [14] Ting Peng, Yizhi Luo, Yuqi Li, Chuanguang Yang, **Ajian Liu**, Ziqiao Weng. "**Style Factorization: Explore Diverse Style Variation for Domain Generalization**". IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2024.
 - [13] Hao Fang, **Ajian Liu**, Ning Jiang, Quan Lu, Guoqing Zhao, Jun Wan. "**VL-FAS: Domain Generalization via Vision-Language Model For Face Anti-Spoofing**”. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2024.
 - [12] Keyao Wang, Guosheng Zhang, Haixiao Yue, **Ajian Liu**\*, Gang Zhang, Haocheng Feng, Junyu Han, Errui Ding, Jingdong Wang. "**Multi-Domain Incremental Learning for Face Presentation Attack Detection**”. Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2024.
@@ -355,6 +356,7 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - **2024.12.03** · 图像处理方法、模型训练方法、装置、设备及介质 — **First inventor（第一发明人）**. Patent No. **ZL202210358363.7** · [CN114693977B](https://patents.google.com/patent/CN114693977B/zh)
 
 # 🎖 Honors and Awards
+
 - **2026** · 入选斯坦福大学与爱思唯尔发布的 2026 年度“全球前 2% 顶尖科学家榜单”，领域为人工智能与图像处理。
 - **2026.06** · **CVPR 2026 Outstanding Reviewer（杰出审稿人）**，获 IEEE/CVF CVPR 2026 组委会表彰。[大会手册](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf)
 - **2025** · 入选斯坦福大学与爱思唯尔发布的 2025 年度“全球前 2% 顶尖科学家榜单”（单年度影响力），领域为人工智能与图像处理。
@@ -372,11 +374,13 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - **2020** · **Second Place, Ground Sentry Unrestricted Face Recognition Challenge（地面哨兵无约束人脸识别挑战赛第二名）**。
 
 # 🌐 Research Impact（成果应用）
+
 - **2026.11** · **公安部鉴定中心｜视频人像真伪鉴定。** 据该中心于 2026 年 11 月 24 日出具的应用证明，中国科学院自动化研究所万军研究员团队研发的通用深度伪造检测技术，已用于该中心的视频人像真伪鉴定和深度伪造检测工作，辅助鉴定人员发现可疑伪造线索并复核复杂样本。
 - **2023.07–08** · **成都第 31 届世界大学生夏季运动会。** 据赛事相关感谢信，中国科学院自动化研究所团队研发的人脸防伪技术为赛事安保中的人脸活体检测与身份核验提供了技术支持。
 - **2023.03** · **博鳌亚洲论坛 2023 年年会。** 据琼海市公安局感谢信，中国科学院自动化研究所团队研发的人脸防伪技术用于年会安保中的人脸活体检测与身份核验。
 
 # 🚀 Projects and Funds
+
 - 北京市自然科学基金面上项目《物理一致性与证据协同推理驱动的AI合成视频检测》，2027 年 1 月至 2029 年 12 月，20 万元，主持。
 - 中国科学院自动化研究所-多模态人工智能系统全国重点实验室-优秀青年基金，2026-07 至 2027-07，10万元，主持.
 - 浙江大学区块链与数据安全全国重点实验室, 2025-07 至 2027-07, 5万元, 主持.
@@ -386,16 +390,19 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - 海外博士后引才专项, 2022-12 至 2025-12, 93万元, 主持.
 
 # 🕵️ Membership
+
 - 北京物联网学会理事2025-2027
 - CSIG-生物特征识别专委会
 - CSIG-数字媒体取证与安全专委会委员
 - IEEE Senior Member
 
 # 🧑‍💻 Editorial Service
+
 - Nominated to the Editorial Board of **IEEE Transactions on Information Forensics and Security (TIFS)**, 2026.
 - Guest Editor, Special Issue "**Trustworthy Multimodal Biometrics Authentication**", IET Biometrics (IF=1.8), 2024.
 
 # 💬 Invited Talks
+
 - *2026.11.01*, VideoVeritas: 基于感知代理学习的 AI 视频鉴真，CCBR 2026 面部多模态生物特征识别与安全论坛.
 - *2026.06.17*, 科研聚会-华为篇-ICML，ICML-2026 论文分享.
 - *2025.11.21*, CCBR论坛，TPAMI-2026 论文分享.
