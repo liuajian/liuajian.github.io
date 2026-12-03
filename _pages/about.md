@@ -350,10 +350,18 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 - **CVPR2019**, **[CASIA_SURF](https://pan.baidu.com/s/1QFDRr-Ovzob6rQYpKeb8wg?pwd=692v)**, Multi-modal Face Anti-spoofing Attack Detection Challenge, **503/4**.
 - Keynote Speakers: Stan Z. Li, Abdenour Hadid, Xiaoming Liu, Guodong Guo, Sébastien Marcela, Guoying Zhao, Ajay Kumar, Alex Kot, Shiguang Shan, Lizhuang Ma, Karthik Nandakumar, Xiang Xu.
 
-# 📜 Patents
-**Selected Granted Chinese Invention Patents（代表性授权发明专利）**
+# 📜 **Selected Granted Chinese Invention Patents（代表性授权发明专利）**
+
+- **2026.02.10** · 一种基于域引导提示分布学习的人脸防伪方法及系统 — **Second inventor（第二发明人）**. Patent No. **ZL202511558726.1** · [CN121033948B](https://patents.google.com/patent/CN121033948B/zh)
 - **2025.05.16** · 一种跨模态融合引导CLIP的域泛化人脸防伪方法 — **First inventor（第一发明人）**. Patent No. **ZL202411423929.5** · [CN119339447B](https://patents.google.com/patent/CN119339447B/zh)
 - **2024.12.03** · 图像处理方法、模型训练方法、装置、设备及介质 — **First inventor（第一发明人）**. Patent No. **ZL202210358363.7** · [CN114693977B](https://patents.google.com/patent/CN114693977B/zh)
+- **2024.08.06** · 图像处理方法、神经网络及其训练方法、设备和介质 — **Second inventor（第二发明人）**. Patent No. **ZL202210152340.0** · [CN114550313B](https://patents.google.com/patent/CN114550313B/zh)
+
+# 📐 **Selected Standards Contributions（代表性标准研制）**
+
+- **2026.08.17** · 基于人工智能多模态技术的信息系统技术要求 第1部分：生物特征识别系统 — **Listed Drafter（主要起草人）**. Standard No. **YD/T 7365.1—2026** · [官方标准信息](https://std.samr.gov.cn/hb/search/stdHBDetailed?id=60607FBFA6D01E09E06397BE0A0ACF94)
+- **2026.08.17** · 基于人工智能多模态技术的信息系统技术要求 第2部分：智能交互系统 — **Listed Drafter（主要起草人）**. Standard No. **YD/T 7365.2—2026** · [官方标准信息](https://std.samr.gov.cn/hb/search/stdHBDetailed?id=60607FBFA6D11E09E06397BE0A0ACF94)
+- **2024.06.13** · Requirements and capability framework of the multimodal fusion system for vision — **Contribution Co-author（附录修订提案共同撰稿人）**. Recommendation No. **ITU-T F.747.14** · [ITU-T Recommendation](https://www.itu.int/rec/T-REC-F.747.14-202406-I/en)
 
 # 🎖 Honors and Awards
 
