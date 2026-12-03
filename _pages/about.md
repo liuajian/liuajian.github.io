@@ -365,21 +365,55 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 
 # 🎖 Honors and Awards
 
-- **2026** · 入选斯坦福大学与爱思唯尔发布的 2026 年度“全球前 2% 顶尖科学家榜单”，领域为人工智能与图像处理。
-- **2026.06** · **CVPR 2026 Outstanding Reviewer（杰出审稿人）**，获 IEEE/CVF CVPR 2026 组委会表彰。[大会手册](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf)
-- **2025** · 入选斯坦福大学与爱思唯尔发布的 2025 年度“全球前 2% 顶尖科学家榜单”（单年度影响力），领域为人工智能与图像处理。
-- **2025** · **广东省计算机学会优秀论文奖一等奖**，获奖论文为 *[Reliable and Balanced Transfer Learning for Generalized Multimodal Face Anti-Spoofing](https://doi.org/10.1109/TPAMI.2025.3573785)*（IEEE TPAMI），本人为共同第一作者。
-- **2025** · **第十九届“挑战杯”全国大学生课外学术科技作品竞赛“人工智能+”专项赛应用赛一等奖**。担任合肥工业大学获奖团队的指导教师，作品为《慧眼识真伪——面向社会场景的全模态 AIGC 鉴伪系统》。[校方报道](https://ci.hfut.edu.cn/info/1065/15954.htm)
-- **2025** · **Outstanding Contribution Award（杰出贡献奖）**，[IJCAI 2025 Workshop & Challenge on Deepfake Detection, Localization, and Interpretability](https://deepfake-workshop-ijcai2025.github.io/main/index.html)。
-- **2025** · **隐者联盟年度杰出论文奖**，获奖论文为 *TASAR: Transfer-Based Attack on Skeletal Action Recognition*（ICLR 2025），本人为合著者。
-- **2024** · **Macao Young Scholars Program（澳门青年学者计划）**，入选。
-- **2024** · **[北京市科学技术协会青年人才托举工程（2024–2026）](https://www.bast.net.cn/art/2024/2/8/art_31266_19153.html)**，入选。
-- **2023** · **First Place, WACV Pedestrian Attribute Recognition Challenge（WACV 行人属性识别竞赛赛道 1 冠军）**，本人为 [melaeric 队成员](https://chalearnlap.cvc.uab.es/challenge/52/description/)。
-- **2022** · **Baidu Deep Learning Lab (IDL) Outstanding Intern of the Year Award（百度深度学习实验室年度优秀实习生奖）**。
-- **2022** · **IET Biometrics High-Impact Article（高影响力论文）**，本人第一作者论文 *[Cross-ethnicity face anti-spoofing recognition challenge: A review](https://doi.org/10.1049/bme2.12002)* 入选 Wiley/IET 专题辑。
-- **2021** · **Huawei Ascend Crowdsourcing Developer（华为昇腾众智开发者）**。
-- **2020** · **[IEEE TBIOM 2020 Best Paper Award（最佳论文奖）](https://ieee-biometrics.org/awards/transactions-on-biometrics-behavior-identity-science-best-paper-award/)**，获奖论文为 *[CASIA-SURF: A Large-Scale Multi-Modal Benchmark for Face Anti-Spoofing](https://doi.org/10.1109/TBIOM.2020.2973001)*，本人为共同第一作者，证书于 2022 年颁发。
-- **2020** · **Second Place, Ground Sentry Unrestricted Face Recognition Challenge（地面哨兵无约束人脸识别挑战赛第二名）**。
+### 2026
+
+- **全球前 2% 顶尖科学家榜单**<br>
+  入选斯坦福大学与爱思唯尔发布的 2026 年度榜单，领域为人工智能与图像处理。
+- **CVPR 2026 杰出审稿人（Outstanding Reviewer）**<br>
+  2026 年 6 月获 IEEE/CVF CVPR 2026 组委会表彰。[大会手册](https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf)
+
+### 2025
+
+- **全球前 2% 顶尖科学家榜单**<br>
+  入选斯坦福大学与爱思唯尔发布的 2025 年度榜单（单年度影响力），领域为人工智能与图像处理。
+- **广东省计算机学会优秀论文奖一等奖**<br>
+  获奖论文为 *Reliable and Balanced Transfer Learning for Generalized Multimodal Face Anti-Spoofing*（IEEE TPAMI），本人为共同第一作者。[论文](https://doi.org/10.1109/TPAMI.2025.3573785)
+- **第十九届「挑战杯」「人工智能+」专项赛应用赛一等奖**<br>
+  指导合肥工业大学学生团队凭《慧眼识真伪——面向社会场景的全模态 AIGC 鉴伪系统》在全国大学生课外学术科技作品竞赛中获奖。[校方报道](https://ci.hfut.edu.cn/info/1065/15954.htm)
+- **IJCB 2025 杰出审稿人奖（Outstanding Reviewer Award）**<br>
+  2025 年 9 月获 IEEE International Joint Conference on Biometrics 组委会表彰。[大会获奖名单](https://iapr.org/archives/ijcb2025/index.html%3Fp=1980.html)
+- **IJCAI 2025 研讨会杰出贡献奖（Outstanding Contribution Award）**<br>
+  获 Workshop & Challenge on Deepfake Detection, Localization, and Interpretability 表彰。[研讨会主页](https://deepfake-workshop-ijcai2025.github.io/main/index.html)
+- **隐者联盟年度杰出论文奖**<br>
+  获奖论文为 *TASAR: Transfer-Based Attack on Skeletal Action Recognition*（ICLR 2025），本人为合著者。
+
+### 2024
+
+- **入选澳门青年学者计划（Macao Young Scholars Program）**
+- **入选北京市科学技术协会青年人才托举工程（2024–2026）** · [入选通知](https://www.bast.net.cn/art/2024/2/8/art_31266_19153.html)
+
+### 2023
+
+- **WACV 行人属性识别竞赛赛道 1 冠军**<br>
+  作为 melaeric 队成员获 WACV Pedestrian Attribute Recognition Challenge 第一名。[赛事结果](https://chalearnlap.cvc.uab.es/challenge/52/description/)
+
+### 2022
+
+- **百度深度学习实验室年度优秀实习生奖**<br>
+  Baidu Deep Learning Lab (IDL) Outstanding Intern of the Year Award.
+- **IET Biometrics 高影响力论文（High-Impact Article）**<br>
+  本人第一作者论文 *Cross-ethnicity face anti-spoofing recognition challenge: A review* 入选 Wiley/IET 专题辑。[论文](https://doi.org/10.1049/bme2.12002)
+
+### 2021
+
+- **华为昇腾众智开发者（Huawei Ascend Crowdsourcing Developer）**
+
+### 2020
+
+- **IEEE TBIOM 2020 最佳论文奖（Best Paper Award）**<br>
+  获奖论文为 *CASIA-SURF: A Large-Scale Multi-Modal Benchmark for Face Anti-Spoofing*，本人为共同第一作者。证书于 2022 年颁发。[论文](https://doi.org/10.1109/TBIOM.2020.2973001) · [获奖名单](https://ieee-biometrics.org/awards/transactions-on-biometrics-behavior-identity-science-best-paper-award/)
+- **地面哨兵无约束人脸识别挑战赛第二名**<br>
+  Second Place, Ground Sentry Unrestricted Face Recognition Challenge.
 
 # 🌐 Research Impact（成果应用）
 
