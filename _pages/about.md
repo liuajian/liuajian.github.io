@@ -33,6 +33,7 @@ Email: <a href="mailto:ajian.liu@ia.ac.cn">ajian.liu@ia.ac.cn</a>, <a href="mail
 # 🔥 News(My CCF-A and IEEE-Trans papers as first, co-first, or corresponding author. I would like to thank all the authors for their contributions.)
 
 - *2026.12*: 🎉🎉 [Haocheng Yuan] 指导学生发表 SCI-1 期刊论文 TIP-2026（本领域 Top 5% 期刊），物理与数字联合攻击检测，通信作者。
+- *2026.10*: 🎉🎉 [Ajian Liu] 入选斯坦福大学与爱思唯尔发布的2026年度“全球前2%顶尖科学家榜单”，所属领域为人工智能与图像处理。
 - *2026.09*: 🎉🎉 [Jiachen Guo] 指导学生发表 CCF-A 会议论文 NeurIPS-2026，大小模型协同，通信作者。
 - *2026.09*: 🎉🎉 [Hao Mo] 指导学生发表 CCF-A 会议论文 NeurIPS-2026，伯努利流模型，通信作者。
 - *2026.07*: 🎉🎉 [Hui Ma] 指导学生发表 SCI-1 期刊论文 TIFS-2026，灵活模态人脸防伪，共同第一作者。
@@ -423,7 +424,6 @@ Hao Fang#, ***Ajian Liu#***, Haocheng Yuan, Junze Zheng, Dingheng Zeng, Yanhong 
 
 # 🚀 Projects and Funds
 
-- 北京市自然科学基金面上项目《物理一致性与证据协同推理驱动的AI合成视频检测》，2027 年 1 月至 2029 年 12 月，20 万元，主持。
 - 中国科学院自动化研究所-多模态人工智能系统全国重点实验室-优秀青年基金，2026-07 至 2027-07，10万元，主持.
 - 浙江大学区块链与数据安全全国重点实验室, 2025-07 至 2027-07, 5万元, 主持.
 - 澳门青年学者计划, 2025-03 至 2027-03, 72万元, 主持.
